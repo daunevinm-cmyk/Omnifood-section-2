@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: #fff;
+    color: #555;
+    font-family: 'Lato', 'Arial', sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.row {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.appscreen {
+    width: 40%;
+}
+.sectionstep{
+    background-color: #f4f4f4;
+}
+
+.step-box:first-child{
+    text-align: right;
+    padding-right: 3%;
+    margin-top: 30px;
+    
+}
+
+.step-box:last-child{
+    padding-left: 3%;
+    margin-top: 70px;
+}
+
+.workstep{
+    margin-bottom: 50px;
+}
+
+.workstep:last-of-type {
+    margin-bottom: 50px;
+}
+
+.workstep div {
+    color: #e67e22;
+    border: 2px solid #e67e22;
+    display: inline-block;
+    border-radius: 50%;
+    height: 55px;
+    width: 55px;
+    text-align: center;
+    padding: 5px;
+    float: left;
+    font-size: 150%;
+    margin-right: 25px;
+}
+
+/* Buttons */
+.btnapp:link, .btnapp:visited{
+    border: 0;
+}
+
+.btnapp img {
+    height: 50px;
+    width: auto;
+    margin-right: 10px;
+}
+/* Heading */
+ h1, h2 {
+    font-weight: 300;
+    text-transform: uppercase;  
+ }
+
+ h2 {
+    font-size: 180%;
+   word-spacing: 2px;
+   text-align: center;
+   margin-bottom: 30px;
+   letter-spacing: 1px;
+ }
+
+ h2:after {
+    display: block;
+    height: 2px;
+    background-color: #e67622;
+    content: " ";
+    width: 100px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    justify-content: space-around;
+}
+
+/* .flex-container-one{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.flex-container-two{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.flex-container-three{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+} */
+
+
+.bordered-one{
+    border: 2px solid #e67622;
+    padding: 5px 10px;
+    display: inline-block;
+    border-radius: 100%;
+}
+
+.bordered-two{
+    border: 2px solid #e67622;
+    padding: 5px 10px;
+    display: inline-block;
+    border-radius: 100%;
+}
+
+.bordered-three{
+    border: 2px solid #e67622;
+    padding: 5px 10px;
+    display: inline-block;
+    border-radius: 100%;
+}
+
+.cities{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: auto;
+    align-items: center;
+}
+.lisbon{
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.sanfran{
+    margin-right: 50px;
+    
+}
+
+.london{
+    margin-right: 50px;
+    margin-left: 50px;
+}
+
+
+
+

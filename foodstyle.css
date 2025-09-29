@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: #fff;
+    color: #555;
+    font-family: 'Lato', 'Arial', sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+}
+
+.row {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+header{
+    padding: 80px 0;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.long.para{
+    line-height: 145%;
+    width: 70%;
+    margin-left: 15%;
+}
+/* Meal Photo */
+.section-meals{
+    padding: 0;
+}
+.mealshowcase{
+    list-style: none;
+    width: 100%;
+}
+
+.meal-photo {
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    background-color: black;
+}
+
+.meal-photo img {
+    opacity: 0.7;
+    width: 100%;
+    height: auto;
+    transform: scale(1.15);
+}
+
+.meal-photo img:hover {
+    opacity: 1;
+    transform: scale(1.00);
+}
+/* Heading */
+ h1, h2 {
+    font-weight: 300;
+    text-transform: uppercase;  
+ }
+
+ h2 {
+    font-size: 180%;
+   word-spacing: 2px;
+   text-align: center;
+   margin-bottom: 30px;
+   letter-spacing: 1px;
+ }
+
+h1{
+    font-size: 110%;
+    margin-bottom: 15px;
+}
+
+h2:after {
+    display: block;
+    height: 2px;
+    background-color: #e67622;
+    content: " ";
+    width: 100px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+
+.column{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    margin-left: 160px;
+    margin-right: 160px;
+    margin-top: 50px;
+}
+
+.column1{
+    margin-right: 10px;
+}
+
+.column2{
+    margin-right: 10px;
+}
+
+.column3{
+    margin-right: 10px;
+}
+
+.icon-big{
+    font-size: 350%;
+    display: block;
+    color: #e67e22;
+    margin-bottom: 10px;
+    --ionicon-stroke-width: 20px;
+}
+
+.line{
+    text-align: center;
+    color: #e67e22;
+}
